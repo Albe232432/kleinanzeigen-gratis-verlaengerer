@@ -1,0 +1,10 @@
+{
+  "name": "kleinanzeigen-gratis-verlaengerer",
+  "version": "0.7.21",
+  "private": true,
+  "description": "Chrome-Erweiterung zum kostenlosen Verlängern eigener Kleinanzeigen",
+  "scripts": {
+    "test": "node tests/static-test.js",
+    "build": "bash scripts/build.sh"
+  }
+}
