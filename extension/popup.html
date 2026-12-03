@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gratis verlängern</title><link rel="stylesheet" href="popup.css"></head>
+<body><main>
+<h1>Gratis verlängern</h1>
+<section><h2>Sicherheit</h2>
+<label>Pause zufällig zwischen</label><div class="row"><input id="pauseMin" type="number" min="1" max="3600" value="8"><span>und</span><input id="pauseMax" type="number" min="1" max="3600" value="15"><span>Sek.</span></div>
+<div class="row"><label>Max. Anzeigen <input id="maxAds" type="number" min="1" max="500" value="25"></label><label>Max. Seiten <input id="maxPages" type="number" min="1" max="100" value="10"></label></div>
+</section>
+<section><h2>Aktionen</h2>
+<button id="checkNow">Kleinanzeigen öffnen und Lauf starten</button>
+<button id="preview">Vorschau, nichts anklicken</button>
+<button id="start" class="primary">Sicheren Lauf starten</button>
+<button id="resume">Unterbrochenen Lauf fortsetzen</button>
+<button id="stop">Ablauf stoppen</button>
+</section>
+<section><h2>Automatische Prüfung</h2>
+<div class="row"><input id="scheduleHours" type="number" min="1" max="720" value="24"><span>Stunden</span></div>
+<label class="toggle"><input id="scheduleRun" type="checkbox"> Bei Zeitplan automatisch verlängern</label>
+<p class="hint">Aus: nur öffnen und prüfen. An: vollständigen Lauf starten.</p>
+<button id="schedule">Prüfzeitplan speichern</button>
+<button id="scheduleOff">Prüfzeitplan ausschalten</button>
+</section>
+<section><h2>Letzter Lauf</h2><pre id="lastRun">Noch kein abgeschlossener Lauf.</pre></section>
+<p id="status" role="status" aria-live="polite"></p>
+<details open><summary>Zusammenfassung</summary><pre id="summary">Noch kein Lauf.</pre></details>
+<details><summary>Protokoll</summary><pre id="log">Noch kein Protokoll.</pre></details>
+<button id="copy">Protokoll kopieren</button>
+<button id="export">Diagnose als JSON herunterladen</button>
+<button id="clear">Gespeicherte Laufdaten löschen</button>
+</main><script src="popup.js"></script></body></html>
