@@ -1,0 +1,7 @@
+dist/
+node_modules/
+*.pem
+*.crx
+kleinanzeigen-diagnose-*.json
+.DS_Store
+Thumbs.db
