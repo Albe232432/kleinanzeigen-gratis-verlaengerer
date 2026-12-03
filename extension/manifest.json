@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Kleinanzeigen Gratis-Verlängerer",
+  "version": "0.7.21",
+  "description": "Verlängert eigene Kleinanzeigen-Anzeigen kostenlos per Klick. Läuft lokal, ohne Datenübertragung an Dritte.",
+  "action": {
+    "default_title": "Gratis verlängern",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "alarms",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.kleinanzeigen.de/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.kleinanzeigen.de/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
